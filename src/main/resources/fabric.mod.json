@@ -1,0 +1,29 @@
+{
+    "schemaVersion": 1,
+    "id": "grammarfix",
+    "version": "1.1.0+1.20-1.21.10",
+    "name": "GrammarFix",
+    "description": "Poe-powered grammar correction for Minecraft chat.",
+    "authors": [
+        "Thijs226"
+    ],
+    "contact": {
+    "homepage": "https://poe.com/Grammar-GPT-5",
+        "sources": "https://github.com/Thijs226/grammarfix"
+    },
+    "license": "MIT",
+    "environment": "*",
+    "entrypoints": {
+        "client": [
+            "com.thijs226.grammarfix.GrammarfixMod"
+        ]
+    },
+    "depends": {
+    "fabricloader": ">=0.16.0",
+    "fabric": ">=0.83.0",
+    "minecraft": ">=1.20 <=1.21.10"
+    },
+    "mixins": [
+        "grammarfix.mixins.json"
+    ]
+}

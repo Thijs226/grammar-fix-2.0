@@ -1,0 +1,13 @@
+{
+    "required": false,
+    "package": "com.thijs226.grammarfix.mixin",
+    "compatibilityLevel": "JAVA_17",
+    "mixins": [],
+    "accessors": [
+        "ScreenAccessor"
+    ],
+    "injectors": {
+        "defaultRequire": 1
+    },
+    "client": []
+}
